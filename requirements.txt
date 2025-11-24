@@ -1,0 +1,2 @@
+duckdb
+pyrfc==3.3.1
